@@ -137,19 +137,15 @@ On first execution:
 ![Claude Code Email Extraction Request](screenshots/01-claude-request.png)
 *Requesting email extraction through Claude Code with the @email-csv-extractor agent*
 
-### 2. Agent Processing
-![Agent Working](screenshots/02-agent-processing.png)
-*Claude Code agent authenticating and fetching emails from Gmail API*
-
-### 3. Extraction Complete
+### 2. Extraction Complete
 ![Extraction Results](screenshots/03-extraction-complete.png)
 *Agent confirmation showing successful extraction with Hebrew support verification*
 
-### 4. CSV in Excel
+### 3. CSV in Excel
 ![Excel Output with Hebrew](screenshots/04-excel-output.png)
 *Exported CSV opened in Microsoft Excel showing Hebrew text properly rendered*
 
-### 5. File Structure
+### 4. File Structure
 ![Project Files](screenshots/05-file-structure.png)
 *Project directory showing organized file structure with csv/ and private/ folders*
 
@@ -168,7 +164,6 @@ AI-Agent-GMail/
 │
 ├── screenshots/                # README screenshots
 │   ├── 01-claude-request.png
-│   ├── 02-agent-processing.png
 │   ├── 03-extraction-complete.png
 │   ├── 04-excel-output.png
 │   └── 05-file-structure.png
